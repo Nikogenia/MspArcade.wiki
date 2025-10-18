@@ -3,3 +3,19 @@
 
 # Commands
 
+
+# Mebis
+
+
+# UEFI
+
+
+# Network
+
+
+# System
+
+
+# Software
+
+
