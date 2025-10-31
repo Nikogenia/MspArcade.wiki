@@ -14,6 +14,7 @@
 
 
 # System
+Debian GNOME X11
 
 
 # Software
